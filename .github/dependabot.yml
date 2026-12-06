@@ -3,14 +3,20 @@ updates:
   - package-ecosystem: "docker"
     directory: "/.docker"
     schedule:
-      interval: "daily"
+      interval: "weekly"
 
+    cooldown:
+      default-days: 3
   - package-ecosystem: "docker-compose"
     directory: "/"
     schedule:
-      interval: "daily"
+      interval: "weekly"
 
+    cooldown:
+      default-days: 3
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
-      interval: "daily"
+      interval: "weekly"
+    cooldown:
+      default-days: 3
